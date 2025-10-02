@@ -1,0 +1,30 @@
+.features-list {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 80px; /* cards ke beech ka distance */
+  padding: 50px 0;
+  background-color: #fefdf9; /* halka cream background */
+}
+
+.feature-card {
+  text-align: center;
+  max-width: 220px;
+}
+
+.feature-icon {
+  width: 60px;
+  height: auto;
+  margin-bottom: 15px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.feature-title {
+  font-size: 15px;
+  font-weight: 500;
+  color: #2b2b2b;
+  margin: 0;
+  line-height: 1.4;
+}

@@ -1,0 +1,81 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 50px;
+  height: 70px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: white;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 22px;
+  display: flex;
+  align-items: center;
+  color: black;
+}
+
+.dot {
+  color: #facc15; /* bright yellow dot */
+  margin-left: 4px;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 36px;
+  font-weight: 600;
+  font-size: 15px;
+  color: black;
+  padding: 0;
+  margin: 0;
+}
+
+.nav-links li {
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.nav-links li:hover {
+  color: #facc15; /* optional hover effect */
+}
+
+.auth-buttons {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.sign-in {
+  background: transparent;
+  border: 1.5px solid black;
+  padding: 8px 22px;
+  border-radius: 25px;
+  font-weight: 700;
+  cursor: pointer;
+  font-size: 14px;
+  color: black;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.sign-in:hover {
+  background-color: black;
+  color: white;
+}
+
+.sign-up {
+  background-color: black;
+  border: none;
+  padding: 8px 22px;
+  border-radius: 25px;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s ease;
+}
+
+.sign-up:hover {
+  background-color: #333333;
+}
